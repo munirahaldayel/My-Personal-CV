@@ -1,0 +1,46 @@
+body {
+    background-color: white;
+    color: black;
+    font-family: Arial;
+    margin: 30px;
+}
+
+h1 {
+    color: #9b719b;
+    text-align: center;
+}
+
+body > p {
+    text-align: center;
+}
+
+nav {
+    text-align: center;
+    margin: 20px;
+}
+
+a {
+    color: #9b719b;
+}
+
+h2 {
+    color: #9b719b;
+    background-color: #f5edf5;
+    padding: 8px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+button {
+    background-color: #9b719b;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #795579;
+}
